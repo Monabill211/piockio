@@ -4,7 +4,7 @@ export default function Landing() {
     <section
       className="relative h-screen bg-cover bg-center flex items-center justify-center text-center"
       style={{
-        backgroundImage: "url('/1cd595fbbe8144410ee9f13697a4acd6.jpg')",
+        backgroundImage: "url('/desk-1.jpg')",
       }}
     >
       {/* تظليل خفيف علشان النص يبان */}

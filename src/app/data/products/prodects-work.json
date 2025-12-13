@@ -1,0 +1,429 @@
+[
+{
+    "id": "work-01",
+    "title": "خلية عمل",
+    "desc": " خلية عمل موديل 1 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/work-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/work-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/work-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "تصنيع",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/work-1.jpg",
+    "/work-2.jpg",
+    "/work-3.jpg"
+    ]
+  },
+{
+    "id": "work-02",
+    "title": "خلية عمل 2",
+    "desc": " خلية عمل موديل 2 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/work-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/work-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/work-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/work-1.jpg",
+    "/work-2.jpg",
+    "/work-3.jpg"
+    ]
+  },
+{
+    "id": "work-03",
+    "title": "خلية عمل 3",
+    "desc": " خلية عمل موديل 3 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/work-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/work-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/work-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/work-1.jpg",
+    "/work-2.jpg",
+    "/work-3.jpg"
+    ]
+  },
+{
+    "id": "work-04",
+    "title": "خلية عمل 4",
+    "desc": " خلية عمل موديل 4 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/work-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/work-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/work-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/work-1.jpg",
+    "/work-2.jpg",
+    "/work-3.jpg"
+    ]
+  },
+{
+    "id": "work-05",
+    "title": "خلية عمل 5",
+    "desc": " خلية عمل موديل 5 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/work-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/work-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/work-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/work-1.jpg",
+    "/work-2.jpg",
+    "/work-3.jpg"
+    ]
+  },
+{
+    "id": "work-06",
+    "title": "خلية عمل 6",
+    "desc": " خلية عمل موديل 6 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/work-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/work-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/work-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/work-1.jpg",
+    "/work-2.jpg",
+    "/work-3.jpg"
+    ]
+  },
+{
+    "id": "work-07",
+    "title": "خلية عمل 7",
+    "desc": " خلية عمل موديل 7 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/work-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/work-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/work-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/work-1.jpg",
+    "/work-2.jpg",
+    "/work-3.jpg"
+    ]
+  }
+]

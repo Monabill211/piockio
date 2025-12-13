@@ -1,9 +1,12 @@
 import Footer from "../footer";
 import Header from "../header";
 import ProductCard from "../proudectcard";
+import meeting from "../data/products/prodects-meeting.json";
 
 
 export default function MeetingS(){
+   const meetingProducts = meeting.slice(0, 9);
+    // const chersmangerProductss = chairs.slice(3, 7);
     return(
         <>
         <Header/>
@@ -36,136 +39,9 @@ export default function MeetingS(){
 
 
 
-    
-         <ProductCard
-                        id="1"
-                        img="\2e05b2e3931b3ca0e97ea8c0c265b2f5.jpg"
-                        title="طربيزت اجتماعات"
-                        desc="طربيزت اجتماعات عصرية تتسع  لي 9 اشخاص"
-                        price="10000"
-                        style={{ paddingTop: "50px" }}
-                      />
-      <ProductCard
-                        id="1"
-                        img="\1247f526adb01cb85464b6721630d38f.jpg"
-                         title="طربيزت اجتماعات"
-                        desc="طربيزت اجتماعات عصرية تتسع  لي 10 اشخاص"
-                        price="20000"
-                        style={{ paddingTop: "50px" }}
-                      />
-       <ProductCard
-                       id="1"
-                       img="\4ef97163f5ebdae777f4eb64463db178.jpg"
-                      title="طربيزت اجتماعات"
-                         desc="طربيزت اجتماعات عصرية تتسع  لي 8 اشخاص"
-                       price="180000"
-                       style={{ paddingTop: "50px" }}
-                     />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-      <ProductCard
-                        id="1"
-                        img="\2e05b2e3931b3ca0e97ea8c0c265b2f5.jpg"
-                        title="طربيزت اجتماعات"
-                        desc="طربيزت اجتماعات عصرية تتسع  لي 9 اشخاص"
-                        price="10000"
-                        style={{ paddingTop: "50px" }}
-                      />
-                      
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                        id="1"
-                        img="\1247f526adb01cb85464b6721630d38f.jpg"
-                         title="طربيزت اجتماعات"
-                        desc="طربيزت اجتماعات عصرية تتسع  لي 10 اشخاص"
-                        price="20000"
-                        style={{ paddingTop: "50px" }}
-                      />
-        <ProductCard
-                        id="1"
-                        img="\1247f526adb01cb85464b6721630d38f.jpg"
-                         title="طربيزت اجتماعات"
-                        desc="طربيزت اجتماعات عصرية تتسع  لي 10 اشخاص"
-                        price="20000"
-                        style={{ paddingTop: "50px" }}
-                      />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-         <ProductCard
-                        id="1"
-                        img="\1247f526adb01cb85464b6721630d38f.jpg"
-                         title="طربيزت اجتماعات"
-                        desc="طربيزت اجتماعات عصرية تتسع  لي 10 اشخاص"
-                        price="20000"
-                        style={{ paddingTop: "50px" }}
-                      />
+      {meetingProducts.map((p, i) => (
+              <ProductCard key={i} product={p} />
+            ))}
                              </div>
                              <Footer/>
         </>

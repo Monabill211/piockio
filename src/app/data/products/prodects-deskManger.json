@@ -1,0 +1,490 @@
+[
+{
+    "id": "deskManger-01",
+    "title": " مكتب مدير 1",
+    "desc": " مكتب مدير موديل 1 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": 20000
+},
+  {
+    "size": "140",
+  "price": 24000
+  },
+  {
+    "size": "180",
+  "price": 26000
+  },
+  { 
+    "size": "220",
+  "price": 30000
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 20,
+      "maxDays": 30
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "deskManger-02",
+    "title": " مكتب مدير 2",
+    "desc": " مكتب مدير موديل 2 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": 20000
+},
+  {
+    "size": "140",
+  "price": 24000
+  },
+  {
+    "size": "180",
+  "price": 26000
+  },
+  { 
+    "size": "220",
+  "price": 30000
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "deskManger-03",
+    "title": " مكتب مدير 3",
+    "desc": " مكتب مدير موديل 3 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "deskManger-04",
+    "title": " مكتب مدير 4",
+    "desc": " مكتب مدير موديل 4 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "deskManger-05",
+    "title": " مكتب مدير 5",
+    "desc": " مكتب مدير موديل 5 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "deskManger-06",
+    "title": " مكتب مدير 6",
+    "desc": " مكتب مدير موديل 6 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "deskManger-07",
+    "title": " مكتب مدير 7",
+    "desc": " مكتب مدير موديل 7 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "تصنيع",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "deskManger-07",
+    "title": " مكتب مدير 7",
+    "desc": " مكتب مدير موديل 7 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  }
+]

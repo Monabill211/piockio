@@ -1,8 +1,12 @@
 import Footer from "../footer";
 import Header from "../header";
 import ProductCard from "../proudectcard";
+import desk from "../data/products/products-desk.json";
+import deskManager from "../data/products/prodects-deskManger.json";
 
 export default function OfficeS(){
+   const office = desk.slice(0, 7);
+    const officemanger = deskManager.slice(0, 7);
     return(
         <>
         
@@ -34,64 +38,9 @@ export default function OfficeS(){
       </div>  
       <div div className=" flex flex-wrap gap-5 justify-evenly  " style={{margin:"20px"}}>
                  
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="\506d42f7fe1ba28b17a704749a179f86.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="\a3bdafb21267fdefdf7ecb4c6b442242.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="\506d42f7fe1ba28b17a704749a179f86.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-                        
-                         
-        <ProductCard
-                           id="1"
-                           img="\a3bdafb21267fdefdf7ecb4c6b442242.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="\a3bdafb21267fdefdf7ecb4c6b442242.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         /> </div>
+          {office.map((p, i) => (
+                  <ProductCard key={i} product={p} />
+                ))} </div>
                           <div
         className="flex flex-col items-center text-center my-10"
         style={{ paddingTop: "50px",marginBottom:"50px" }}
@@ -119,79 +68,9 @@ export default function OfficeS(){
       </div>
                                <div div className=" flex flex-wrap gap-5 justify-evenly  " style={{margin:"20px"}}>
 
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
-        <ProductCard
-                           id="1"
-                           img="/b321e2485da40c0dde2685c3a4fdcb56.jpg"
-                           title="مكتب"
-                           desc="مكتب مدير"
-                           price="10000"
-                           style={{ paddingTop: "50px" }}
-                         />
+        {officemanger.map((p, i) => (
+                <ProductCard key={i} product={p} />
+              ))}
                                                 </div>
                                                       <Footer/>
         </>

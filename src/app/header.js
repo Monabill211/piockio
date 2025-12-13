@@ -12,6 +12,10 @@ import Link from "next/link";
 export default function Header() {
 const [open, setOpen] = useState(false);
 
+function LanguageClick(){
+
+}
+
  
   return (
     <>
@@ -37,9 +41,45 @@ const [open, setOpen] = useState(false);
               style={{ paddingRight: "40px" }}
             >
               <SearchIcon className="cursor-pointer hover:text-red-500 font-bold fonr-3x1" />
-              <LanguageIcon className="cursor-pointer hover:text-red-500 font-bold fonr-3x1" />
+< span className="hidden md:inline">
+      <div className="relative">
+
+        {/* زرار فتح المنيو */}
+        <button
+          onClick={() => setOpenLa(!open)}
+          className="hover:text-black flex items-center gap-2 text-2xl font-bold cursor-pointer"
+        >
+                        <LanguageIcon className="cursor-pointer hover:text-red-500 font-bold fonr-3x1" />
+
+        </button>
+
+        {/* الـ Overlay — يقفل لما تدوس برا */}
+        {open && (
+          <div
+            className="fixed inset-0 z-40"
+            onClick={() => setOpenLa(false)}
+          ></div>
+        )}
+
+        {/* المنيو */}
+        <div
+          className={`
+            fixed left-[5%] top-[80px] 
+            bg-white shadow-lg rounded-lg p-6 z-50
+            transition-all duration-500
+            ${open ? "opacity-100 visible" : "opacity-0 invisible"}
+          `}
+        >
+          <div>العربية</div>
+          <div>English</div>
+          
+        </div>
+      </div>
+    </span>
               
-              <FavoriteIcon className="cursor-pointer hover:text-red-500 font-bold fonr-3x1" />
+                <Link href="/love">
+                        <FavoriteIcon className="cursor-pointer hover:text-red-500 font-bold fonr-3x1" />
+               </Link>
               <Link href="/cart">
               <ShoppingCartIcon className="cursor-pointer hover:text-red-500 font-bold fonr-3x1" /></Link>
             </div>
@@ -164,8 +204,10 @@ const [open, setOpen] = useState(false);
           >
             <SearchIcon className="cursor-pointer hover:text-red-500 font-bold fonr-3x1" />
             <LanguageIcon className="cursor-pointer hover:text-red-500 font-bold fonr-3x1" />
-          
-            <FavoriteIcon className="cursor-pointer hover:text-red-500 font-bold fonr-3x1" />
+               <Link href="/love">
+                        <FavoriteIcon className="cursor-pointer hover:text-red-500 font-bold fonr-3x1" />
+               </Link>
+   
             <Link href="/cart">
            
             <ShoppingCartIcon className="cursor-pointer hover:text-red-500 font-bold fonr-3x1" /> </Link>

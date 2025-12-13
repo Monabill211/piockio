@@ -9,7 +9,8 @@ import Meeting from "./meeting";
 import Offcie from "./office";
 import OffcieM from "./officemanger";
 import Work from "./work";
-import Chers from "./chers";
+import Chers from "./chairs";
+import Chairs from "./chairs";
 
 export default function Home() {
   return (
@@ -21,7 +22,7 @@ export default function Home() {
  
       <Offcie/>
       <OffcieM/>
-   <Chers/>
+   <Chairs/>
       <Meeting/>   <Work/>
 <Footer/>
      </div>

@@ -1,0 +1,490 @@
+[
+{
+    "id": "desk-01",
+    "title": " مكتب 1",
+    "desc": " مكتب موديل 1 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "تصنيع",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "desk-02",
+    "title": " مكتب 2",
+    "desc": " مكتب موديل 3 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "desk-03",
+    "title": " مكتب 3",
+    "desc": " مكتب موديل 3 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "desk-04",
+    "title": " مكتب 4",
+    "desc": " مكتب موديل 4 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "desk-05",
+    "title": " مكتب 4",
+    "desc": " مكتب موديل 4 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "desk-06",
+    "title": " مكتب 5",
+    "desc": " مكتب موديل 5 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "desk-07",
+    "title": " مكتب 6",
+    "desc": " مكتب موديل 6 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  },
+{
+    "id": "desk-08",
+    "title": " مكتب 7",
+    "desc": " مكتب موديل 7 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/desk-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/desk-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/desk-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/desk-1.jpg",
+    "/desk-2.jpg",
+    "/desk-3.jpg"
+    ]
+  }
+]

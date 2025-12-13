@@ -1,0 +1,429 @@
+[
+{
+    "id": "meeting-01",
+    "title": "طربيزت اجتماعات 1",
+    "desc": " طربيزت اجتماعات موديل 1 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/meeting-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/meeting-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/meeting-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "تصنيع",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/meeting-1.jpg",
+    "/meeting-2.jpg",
+    "/meeting-3.jpg"
+    ]
+  },
+{
+    "id": "meeting-02",
+    "title": "طربيزت اجتماعات 2",
+    "desc": " طربيزت اجتماعات موديل 2 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/meeting-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/meeting-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/meeting-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/meeting-1.jpg",
+    "/meeting-2.jpg",
+    "/meeting-3.jpg"
+    ]
+  },
+{
+    "id": "meeting-03",
+    "title": "طربيزت اجتماعات 3",
+    "desc": " طربيزت اجتماعات موديل 3 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/meeting-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/meeting-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/meeting-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/meeting-1.jpg",
+    "/meeting-2.jpg",
+    "/meeting-3.jpg"
+    ]
+  },
+{
+    "id": "meeting-04",
+    "title": "طربيزت اجتماعات 4",
+    "desc": " طربيزت اجتماعات موديل 4 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/meeting-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/meeting-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/meeting-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/meeting-1.jpg",
+    "/meeting-2.jpg",
+    "/meeting-3.jpg"
+    ]
+  },
+{
+    "id": "meeting-05",
+    "title": "طربيزت اجتماعات 5",
+    "desc": " طربيزت اجتماعات موديل 5 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/meeting-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/meeting-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/meeting-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/meeting-1.jpg",
+    "/meeting-2.jpg",
+    "/meeting-3.jpg"
+    ]
+  },
+{
+    "id": "meeting-06",
+    "title": "طربيزت اجتماعات 6",
+    "desc": " طربيزت اجتماعات موديل 6 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/meeting-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/meeting-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/meeting-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/meeting-1.jpg",
+    "/meeting-2.jpg",
+    "/meeting-3.jpg"
+    ]
+  },
+{
+    "id": "meeting-07",
+    "title": "طربيزت اجتماعات 7",
+    "desc": " طربيزت اجتماعات موديل 7 بجودة ممتازة.",
+    "price": 20000,
+    
+    "colors": [
+      {
+        "name": "Black",
+        "color": "#000000",
+        "image": "/meeting-1.jpg"
+      },
+      {
+        "name": "Dark Gray",
+        "color": "#555555",
+        "image": "/meeting-2.jpg"
+      },
+      {
+        "name": "Light Gray",
+        "color": "#cccccc",
+        "image": "/meeting-3.jpg"
+      }
+    ],
+    "size":[
+ {
+   "size": "120",
+  "price": "20000" 
+},
+  {
+    "size": "140",
+  "price": "24000"
+  },
+  {
+    "size": "180",
+  "price": "26000"
+  },
+  { 
+    "size": "220",
+  "price": "30000"
+  }
+    ],
+    "material": "معدن",
+    "absolute": "جاهز",
+    "3ard":"65",
+    "artfa3":"75",
+    "codeProdect":"25f24",
+    "taslem-taghs":"يومين",
+    "taslem-taghsel5ma":" 5 ايام ",
+    "taslem-tasne3":" 10ايام",
+    "taslem-dehan":" 5ايام",
+    "manufacturing": {
+      "is_custom": false,
+      "minDays": 7,
+      "maxDays": 15
+    },
+    "images": [
+     "/meeting-1.jpg",
+    "/meeting-2.jpg",
+    "/meeting-3.jpg"
+    ]
+  }
+]
