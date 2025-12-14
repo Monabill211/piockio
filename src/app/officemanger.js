@@ -1,5 +1,5 @@
 "use client";
-import desk from "./data/products/products-desk.json";
+import desk from "./data/products/prodects-deskManger.json";
 
 import { useEffect, useState } from "react";
 import ProductCard from "./proudectcard";
@@ -7,7 +7,7 @@ import KeyboardDoubleArrowRightIcon from '@mui/icons-material/KeyboardDoubleArro
 import Link from "next/link";
 
 export default function OffcieM() {
-     const deskProducts = desk.slice(4, 8);
+     const deskProducts = desk.slice(0, 4);
   
 
   // const [managerDesks, setManagerDesks] = useState([]);

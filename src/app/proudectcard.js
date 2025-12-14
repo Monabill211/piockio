@@ -11,6 +11,8 @@ export default function ProductCard({ product }) {
   const [hovered, setHovered] = useState(false);
   const [fav, setFav] = useState(false);
   const router = useRouter();
+  const [showToast, setShowToast] = useState(false);
+
 
   // تحميل حالة المفضلة من localStorage
   useEffect(() => {
@@ -23,31 +25,47 @@ export default function ProductCard({ product }) {
     const newFav = !fav;
     setFav(newFav);
     localStorage.setItem(`fav_${id}`, newFav);
-  };
+     const addToLove = (e) => {
+  e.stopPropagation();
 
-  const addToLove = (e) => {
-    e.stopPropagation();
+  const love = JSON.parse(localStorage.getItem("love")) || [];
 
-    const love = JSON.parse(localStorage.getItem("love")) || [];
-    const item = { id, title, price, img: images[0] };
-    love.push(item);
+  if (!love.includes(product.id)) {
+    love.push(product);
     localStorage.setItem("love", JSON.stringify(love));
+  }
+  console.log(love)
+};
   };
+
+
+ 
 
   const addToCart = (e) => {
-    e.stopPropagation();
+  e.stopPropagation();
 
-    const cart = JSON.parse(localStorage.getItem("cart")) || [];
-    const item = { id, title, price, img: images[0] };
-    cart.push(item);
+  const cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+  if (!cart.find((item) => item.id === product.id)) {
+    cart.push(product);
     localStorage.setItem("cart", JSON.stringify(cart));
-  };
+
+    setShowToast(true);
+    setTimeout(() => {
+      setShowToast(false);
+    }, 3000);
+  }
+};
+
+
 
   return (
     <div
       className="w-[160px] h-fit bg-white rounded-2xl shadow-md overflow-hidden text-center pb-4 hover:-translate-y-1 transition cursor-pointer"
       onClick={() => router.push(`/product/${id}`)}
     >
+  
+
       <div className="relative">
         <img
           src={hovered ? images[1] || images[0] : images[0]}

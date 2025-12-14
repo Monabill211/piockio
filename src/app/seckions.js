@@ -43,7 +43,7 @@ export default function Section() {
             مكاتب
           </h3>
         </div></Link>
-                <Link href="/chers" >
+                <Link href="/chairs" >
 
         <div className="w-36 h-36 cursor-pointer hover:text-red-500 ">
           <img src="\chers-1.jpg"  className="w-36 h-36" />

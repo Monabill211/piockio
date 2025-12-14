@@ -12,7 +12,9 @@ import MusicNoteIcon from "@mui/icons-material/MusicNote"; // للتيك توك
 export default function Footer() {
   return (
     <footer className="bg-[#4a4a4a] text-white py-10 px-6" dir="ltr "
-    style={{paddingTop:"30px",paddingRight:"30px",paddingLeft:'30px',marginTop:"30px"}}>
+    style={{paddingTop:"30px",paddingRight:"30px",paddingLeft:'30px',marginTop:"30px", bottom: "0"
+    // ,position: "absolute"
+    }}>
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
 
         {/* القسم الأول */}

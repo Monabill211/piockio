@@ -27,12 +27,12 @@ export default function ProductPage() {
     const { id } = useParams();
 
 const product = allProducts.find((p) => p.id === id);
+
+
+if (!product) {
+  return <p className="text-center mt-10">المنتج غير موجود</p>;
+}
 const hasSize = Array.isArray(product.size) && product.size.length > 0;
-
-
-  if (!product) {
-    return <p className="text-center mt-10">المنتج غير موجود</p>;
-  }
 
   // 2️⃣ States
   const [selectedSize, setSelectedSize] = useState(null);
@@ -111,7 +111,7 @@ useEffect(() => {
             >
               <Image
                 src={selectedImg}
-alt={`${selectedColor.name}${hasSize ? ` ${selectedSize.size}` : ""}`}
+alt={`${selectedColor.name}${hasSize ? ` ${selectedSize?.size}` : ""}`}
                 width={600}
                 height={600}
                 className="rounded-2xl shadow-lg cursor-pointer"
@@ -127,7 +127,7 @@ alt={`${selectedColor.name}${hasSize ? ` ${selectedSize.size}` : ""}`}
             <h2 className="text-2xl font-bold">{title}</h2>
             <p className="text-gray-500">
 {desc} - {selectedColor.name}
-{hasSize && ` - ${selectedSize.size}`}
+{selectedSize?.size && ` - ${selectedSize.size}`}
             </p>
 
             <p className="text-3xl font-semibold mt-2">
@@ -309,7 +309,7 @@ alt={`${selectedColor.name}${hasSize ? ` ${selectedSize.size}` : ""}`}
 
       <tr className="text-center">
         <td className="font-semibold py-2">الطول</td>
-       <td>{hasSize ? `${selectedSize.size} سم` : "-"}</td>
+<td>{selectedSize?.size ? `${selectedSize.size} سم` : "-"}</td>
 
       </tr>
 
@@ -350,7 +350,7 @@ alt={`${selectedColor.name}${hasSize ? ` ${selectedSize.size}` : ""}`}
       <tr className="text-center">
         <td className="font-semibold py-2">كود المنتج</td>
         {codeProdect}
-{hasSize && `-${selectedSize.size}`}-{selectedColor.name}
+{`${codeProdect}${selectedSize?.size ? `-${selectedSize.size}` : ""}-${selectedColor.name}`}
 
       </tr>
 
